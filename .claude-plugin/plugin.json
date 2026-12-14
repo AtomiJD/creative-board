@@ -1,7 +1,7 @@
 {
   "name": "creative-board",
   "displayName": "Creative Board",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Brainstorming in three rounds on a shared Whiteboard: Claude proposes ideas, you or your team judge with stickers and comments, and the session ends with a design note and tasks. Four optional rounds are borrowed from Six Sigma.",
   "author": {
     "name": "AtomiJD",
